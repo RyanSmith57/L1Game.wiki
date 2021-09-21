@@ -8,6 +8,19 @@ what keys are used to play
 
 what vars , constants and functions are needed
 
+playerXpos
+playerYpos
+playerXspeed
+playerYspeed
+PLAYER_SIZE
+
+enemyXpos
+enemyYpos
+enemyXspeed
+enemyYspeed
+ENEMY_SIZE
+
+
 add details to the functions
 
 eg var playerXpos = num
