@@ -5,6 +5,7 @@ how do you win/lose
 no win or lose the player just tries to get a better high score
 
 what keys are used to play
+spacebar
 
 what vars , constants and functions are needed
 
